@@ -7,11 +7,12 @@ const Header = () => {
     solution: false,
     resource: false,
     pricing: false,
+    sanjay: false,
   });
 
   const toggleDropdown = (menu) => {
     setDropdowns(prev => {
-      const newState = { product: false, solution: false, resource: false, pricing: false };
+      const newState = { product: false, solution: false, resource: false, pricing: false, sanjay: false };
       newState[menu] = !prev[menu];
       return newState;
     });
@@ -126,6 +127,33 @@ const Header = () => {
                   <a href="#compare">All Plans</a>
                   <a href="#features">Features</a>
                   <a href="#support">Support</a>
+                </div>
+              </div>
+            )}
+          </li>
+          <li className="nav-item">
+            <button className="nav-link" onClick={() => toggleDropdown('sanjay')}>
+              Sanjay Products <span className="dropdown-icon">▼</span>
+            </button>
+            {dropdowns.sanjay && (
+              <div className="dropdown mega-dropdown">
+                <div className="mega-column">
+                  <h4>Web Development</h4>
+                  <a href="#react-apps">React Applications</a>
+                  <a href="#node-backend">Node.js Backend</a>
+                  <a href="#full-stack">Full Stack Solutions</a>
+                </div>
+                <div className="mega-column">
+                  <h4>Design Services</h4>
+                  <a href="#ui-ux">UI/UX Design</a>
+                  <a href="#branding">Branding</a>
+                  <a href="#graphics">Graphics Design</a>
+                </div>
+                <div className="mega-column">
+                  <h4>Consulting</h4>
+                  <a href="#tech-consult">Tech Consulting</a>
+                  <a href="#project-mgmt">Project Management</a>
+                  <a href="#training">Training</a>
                 </div>
               </div>
             )}
