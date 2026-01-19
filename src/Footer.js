@@ -6,8 +6,8 @@ const Footer = () => {
     <footer className="footer">
       <div className="footer-content">
         <div className="footer-section">
-          <h4>Wixie</h4>
-          <p>Build your website with ease.</p>
+          <h4>Sanjay Web Builder</h4>
+          <p>Professional web development by Sanjay.</p>
         </div>
         <div className="footer-section">
           <h4>Product</h4>
@@ -33,7 +33,7 @@ const Footer = () => {
         </div>
       </div>
       <div className="footer-bottom">
-        <p>&copy; 2023 Wixie. All rights reserved.</p>
+        <p>&copy; 2024 Sanjay Web Builder. All rights reserved.</p>
       </div>
     </footer>
   );

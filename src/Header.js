@@ -160,7 +160,7 @@ const Header = () => {
           </li>
         </ul>
       </nav>
-      <div className="logo">Wixie</div>
+      <div className="logo">Sanjay Web Builder</div>
     </header>
   );
 };
